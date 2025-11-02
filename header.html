@@ -1,0 +1,108 @@
+    <nav class="nav-gradient shadow-2xl sticky top-0 z-50 border-b border-gray-800">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <img src="LOGO.jpg" alt="BM CARRENTAL CHIANG RAI" class="h-12 w-auto mr-3 object-contain">
+                    <div class="text-white">
+                        <div class="text-xl font-bold tracking-tight">BM CARRENTAL</div>
+                        <div class="text-xs text-red-400 font-medium tracking-wider">CHIANG RAI</div>
+                    </div>
+                </div>
+
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.php" class="text-amber-500 font-bold border-b-2 border-amber-500 pb-1">หน้าแรก</a>
+                    <a href="บริการ.php" class="text-gray-300 hover:text-amber-400 transition duration-300 font-medium">บริการเช่ารถ</a>
+                    <a href="all-cars.php" class="text-gray-300 hover:text-amber-400 transition duration-300 font-medium">รถทั้งหมด</a>
+                    <a href="#" class="text-gray-300 hover:text-amber-400 transition duration-300 font-medium">โปรโมชั่น</a>
+                    <a href="#" class="text-gray-300 hover:text-amber-400 transition duration-300 font-medium">ติดต่อเรา</a>
+                </div>
+
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="tel:065-356-4549" class="contact-badge flex items-center hover:bg-gray-800/50 transition-all duration-300 rounded-lg px-3 py-2">
+                        <i class="fas fa-phone text-amber-400 mr-2 transition-colors duration-300"></i>
+                        <span class="font-bold">065-356-4549</span>
+                    </a>
+                    
+                    <a href="https://line.me/ti/p/1ZApD7SSAq" target="_blank" class="contact-badge flex items-center hover:bg-gray-800/50 transition-all duration-300 rounded-lg px-3 py-2">
+                        <i class="fab fa-line text-amber-400 mr-2 transition-colors duration-300"></i>
+                        <span class="font-bold">@1ZApD7SSAq</span>
+                    </a>
+                    
+                    <div class="language-dropdown">
+                        <button class="flex items-center text-gray-300 hover:text-amber-400 transition duration-200 p-2">
+                            <img src="https://flagcdn.com/w40/th.png" width="20" alt="ไทย" class="rounded mr-2">
+                            <span class="font-medium">TH</span>
+                            <i class="fas fa-chevron-down text-xs ml-1"></i>
+                        </button>
+                        <div class="language-dropdown-content">
+                            <a href="#" class="flex items-center">
+                                <img src="https://flagcdn.com/w40/th.png" width="20" alt="ไทย" class="rounded mr-2">
+                                <span class="font-medium">ไทย</span>
+                                <i class="fas fa-check text-amber-400 ml-auto"></i>
+                            </a>
+                            <a href="#" class="flex items-center">
+                                <img src="https://flagcdn.com/w40/gb.png" width="20" alt="English" class="rounded mr-2">
+                                <span class="font-medium">English</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <button id="mobile-menu-button" class="md:hidden text-gray-300 p-2 rounded-lg hover:bg-gray-800 transition-all duration-300">
+                    <div class="hamburger-icon">
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                    </div>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden bg-gray-900 border-t border-gray-800">
+            <div class="container mx-auto px-4 py-4">
+                <div class="flex flex-col space-y-4">
+                    <a href="index.php" class="text-amber-500 font-bold border-l-4 border-amber-500 pl-4 py-2">หน้าแรก</a>
+                    <a href="บริการ.php" class="text-gray-300 hover:text-amber-400 transition duration-300 font-medium pl-4 py-2">บริการเช่ารถ</a>
+                    <a href="all-cars.php" class="text-gray-300 hover:text-amber-400 transition duration-300 font-medium pl-4 py-2">รถทั้งหมด</a>
+                    <a href="#" class="text-gray-300 hover:text-amber-400 transition duration-300 font-medium pl-4 py-2">โปรโมชั่น</a>
+                    <a href="#" class="text-gray-300 hover:text-amber-400 transition duration-300 font-medium pl-4 py-2">ติดต่อเรา</a>
+                    
+                    <!-- Mobile Contact Info -->
+                    <div class="border-t border-gray-700 pt-4 mt-4">
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <a href="tel:065-356-4549" class="contact-badge flex items-center justify-center flex-1 min-w-0">
+                                <i class="fas fa-phone text-amber-400 mr-2"></i>
+                                <span class="font-bold text-sm">065-356-4549</span>
+                            </a>
+                            
+                            <a href="https://line.me/ti/p/1ZApD7SSAq" target="_blank" class="contact-badge flex items-center justify-center flex-1 min-w-0">
+                                <i class="fab fa-line text-amber-400 mr-2"></i>
+                                <span class="font-bold text-sm">@1ZApD7SSAq</span>
+                            </a>
+                        </div>
+                        
+                        <!-- Mobile Language Selection -->
+                        <div class="space-y-3">
+                            <div class="text-sm text-gray-400 mb-3 text-center">เลือกภาษา / Language</div>
+                            <div class="flex space-x-3">
+                                <a href="#" class="language-option-thai flex items-center justify-center flex-1 bg-gradient-to-r from-gray-800 to-gray-700 hover:from-red-600 hover:to-red-500 hover:text-white text-white px-4 py-3 rounded-xl transition-all duration-300 transform hover:scale-105 hover:shadow-lg border border-gray-600 hover:border-red-400">
+                                    <div class="flag-container mr-3">
+                                        <img src="https://flagcdn.com/w40/th.png" width="24" height="16" alt="ไทย" class="rounded-sm shadow-sm border border-gray-500">
+                                    </div>
+                                    <span class="font-bold text-sm">ไทย</span>
+                                </a>
+                                <a href="#" class="language-option-english flex items-center justify-center flex-1 bg-gradient-to-r from-gray-800 to-gray-700 hover:from-blue-600 hover:to-blue-500 hover:text-white text-white px-4 py-3 rounded-xl transition-all duration-300 transform hover:scale-105 hover:shadow-lg border border-gray-600 hover:border-blue-400">
+                                    <div class="flag-container mr-3">
+                                        <img src="https://flagcdn.com/w40/gb.png" width="24" height="16" alt="English" class="rounded-sm shadow-sm border border-gray-500">
+                                    </div>
+                                    <span class="font-bold text-sm">English</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </nav>
